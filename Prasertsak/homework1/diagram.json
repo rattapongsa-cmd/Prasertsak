@@ -65,7 +65,7 @@
       "type": "wokwi-servo",
       "id": "servo1",
       "top": 130,
-      "left": 410,
+      "left": 430,
       "attrs": { "horn": "cross" }
     }
   ],
@@ -94,9 +94,10 @@
     [ "relay1:GND", "esp:GND.2", "black", [ "h-30", "v40", "h-170" ] ],
     [ "relay1:IN", "esp:D25", "gold", [ "h-40", "v-100" ] ],
 
-    [ "servo1:V+", "esp:VIN", "red", [ "h-20", "v100", "h-380" ] ],
-    [ "servo1:GND", "esp:GND.2", "black", [ "h-30", "v85", "h-360" ] ],
-    [ "servo1:PWM", "esp:D14", "orange", [ "h-40", "v-60", "h-340" ] ]
+    [ "relay1:COM", "esp:GND.2", "black", [ "h20", "v75", "h-370" ] ],
+    [ "servo1:GND", "relay1:NO", "black", [ "h-30", "v25", "h-50" ] ],
+    [ "servo1:V+", "esp:VIN", "red", [ "h-20", "v100", "h-400" ] ],
+    [ "servo1:PWM", "esp:D14", "orange", [ "h-40", "v-60", "h-360" ] ]
   ],
   "dependencies": {}
 }
